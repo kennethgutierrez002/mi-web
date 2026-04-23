@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Hola Mundo</h1>
+
+<form action="procesar.php" method="POST">
+
+    <label>Nombre</label>
+    <input type="text" name="nombre">
+    <br><br>
+    <label>Edad</label>
+    <input type="number" name="edad">
+    <br><br>
+    <button type="submit">Enviar al servidor</button>
+    <div class="product-card">
+        <div class="img-card" style="background-image: URL\('gray-benz.webp')"></div>
+        <h2>Mercedes Benz C300</h2>
+        <div class="colors">
+            <span class="red-btn">ROJO</span>
+            <span class="gray-btn">GRIS</span>
+        </div>
+        <button id="cartbutton">Agregar al Carrito
+        </button>
+    </div>
+
+</form>
+
+</body>
+</html>
